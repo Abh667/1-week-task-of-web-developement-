@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Alex Morgan</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #243047; background: #f4f7fb; }
+    header { background: #172554; color: white; padding: 24px 8%; }
+    header h1 { margin: 0; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 22px; list-style: none; padding: 0; margin: 12px 0 0; }
+    nav a { color: white; text-decoration: none; font-weight: bold; }
+    main { max-width: 1000px; margin: auto; padding: 28px 20px; }
+    section { background: white; padding: 26px; margin-bottom: 22px; border-radius: 12px; box-shadow: 0 3px 14px #17255412; }
+    h2 { color: #1d4ed8; margin-top: 0; }
+    .about { display: flex; align-items: center; gap: 22px; }
+    .profile { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; padding-left: 20px; }
+    .skills li { background: #e8efff; padding: 7px 13px; border-radius: 20px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { border: 1px solid #dbe3f0; border-radius: 10px; padding: 16px; }
+    .card img { width: 100%; height: 105px; object-fit: cover; border-radius: 7px; }
+    label { display: block; margin: 12px 0 5px; font-weight: bold; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #b9c5d8; border-radius: 6px; font: inherit; }
+    button { margin-top: 14px; padding: 10px 18px; border: 0; border-radius: 6px; color: white; background: #1d4ed8; cursor: pointer; }
+    footer { text-align: center; padding: 20px; color: white; background: #172554; }
+    @media (max-width: 650px) { .about { flex-direction: column; align-items: flex-start; } .cards { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Abhishek kumar mishra</h1>
+    <p>Web Developer | Creative Problem Solver</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <img class="profile" src="https://placehold.co/260x260/1d4ed8/ffffff?text=AM" alt="Placeholder profile portrait representing Alex Morgan">
+        <p>Hello! I am Abhishek , an aspiring web developer who enjoys building simple, useful and accessible websites. I am learning HTML, CSS and JavaScript and love turning ideas into working projects.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Python</li><li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://placehold.co/600x250/dbeafe/172554?text=Task+Manager" alt="Illustration for a task manager project">
+          <h3>Task Manager</h3><p>A simple app concept for organizing daily tasks and tracking progress.</p>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x250/e0e7ff/172554?text=Weather+App" alt="Illustration for a weather app project">
+          <h3>Weather App</h3><p>A weather dashboard concept that presents conditions in a clear layout.</p>
+        </article>
+        <article class="card">
+          <img src="https://placehold.co/600x250/cffafe/172554?text=Book+Tracker" alt="Illustration for a book tracker project">
+          <h3>Book Tracker</h3><p>A reading list concept for recording books and reading status.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Abhi. Built with HTML.</p>
+  </footer>
+</body>
+</html>
